@@ -64,3 +64,4 @@ require 'plugins'								-- enable plugins in this file but declaring the path t
 require 'keymaps'								-- custom mappings
 require 'undo_tree'								-- enables undotree -- native plugin for non linear undo history
 require 'auto_skip'								-- skip brackets/quotes -- minimal
+require 'activity_log'							-- // comments in .txt files + gcb to toggle a { } block
