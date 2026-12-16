@@ -5,7 +5,8 @@
 #██████  ██   ██ ███████ ██   ██ ██   ██  ██████
 
 export EDITOR=nvim
-export PROMPT_COMMAND='history -a'
+export PROMPT_COMMAND='history -a; history -n' # no file size limit, terminals share command history
+
 
 #allows to cd into directory by typing the name
 shopt -s autocd
@@ -72,8 +73,8 @@ alias diff='diff -y --color'
 alias tree='tree -C'
 
 ## Temp?? for my app
-alias pl='/home/enryu/Main/git/pixelLauncher/python/main.py'
-alias ok='/home/enryu/Main/git/clipboardShare/python/main.py'
+alias pl='/home/enryu/main/git/pixelLauncher/python/main.py'
+alias ok='/home/enryu/main/git/clipboardShare/python/main.py'
 
 # virtualization shtuff
 #export LIBVIRT_DEFAULT_URI='qemu:///system'
