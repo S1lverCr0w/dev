@@ -1,0 +1,53 @@
+[Desktop Entry]
+Name[de]=Dokumentenbetrachter
+Name[en_GB]=Document Viewer
+Name[fr]=Visionneur de documents
+Name[ja]=ドキュメントビューアー
+Name[ko]=문서 보기
+Name[ru]=Просмотр документов
+Name[zh_CN]=文档查看器
+Name[zh_HK]=文件檢視器
+Name[zh_TW]=文件檢視器
+Name=Document Viewer
+Comment[de]=Mehrseitige Dokumente anzeigen
+Comment[en_GB]=View multi-page documents
+Comment[fr]=Afficher des documents multipages
+Comment[ja]=複数ページのドキュメントを表示します
+Comment[ko]=다중 페이지 문서를 봅니다
+Comment[ru]=Просмотр многостраничных документов
+Comment[zh_CN]=查看多页文档
+Comment[zh_HK]=顯示多頁文件
+Comment[zh_TW]=顯示多頁文件
+Comment=View multi-page documents
+# Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+Keywords[de]=pdf;ps;postscript;dvi;xps;djvu;tiff;Dokument;Präsentation;Betrachter;Evince;
+Keywords[en_GB]=pdf;ps;postscript;dvi;xps;djvu;tiff;document;presentation;viewer;evince;
+Keywords[fr]=pdf;ps;postscript;dvi;xps;djvu;tiff;document;présentation;visionneur;visualiseur;evince;
+Keywords[ja]=pdf;ps;postscript;dvi;xps;djvu;tiff;document;presentation;viewer;evince;ポストスクリプト;ドキュメント;文書;プレゼンテーション;ビューアー;
+Keywords[ko]=pdf;ps;postscript;포스트스크립트;dvi;xps;djvu;tiff;document;문서;presentation;프리젠테이션;viewer;뷰어;보기;evince;에빈스;
+Keywords[ru]=pdf;ps;postscript;dvi;xps;djvu;tiff;документ;презентация;просмотр;evince;
+Keywords[zh_CN]=pdf;ps;postscript;dvi;xps;djvu;tiff;document;presentation;viewer;文档;演示;幻灯;查看器;
+Keywords[zh_TW]=pdf;ps;postscript;dvi;xps;djvu;tiff;document;presentation;viewer;evince;文件;簡報;檢視器;
+Keywords=pdf;ps;postscript;dvi;xps;djvu;tiff;document;presentation;viewer;evince;
+TryExec=evince
+Exec=env XDG_DATA_HOME=/home/enryu/main/.evince evince %U
+StartupNotify=true
+Terminal=false
+Type=Application
+# Translators: Do NOT translate or transliterate this text (this is an icon file name)!
+Icon=org.gnome.Evince
+Categories=GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics;
+MimeType=application/vnd.comicbook-rar;application/vnd.comicbook+zip;application/x-cb7;application/x-cbr;application/x-cbt;application/x-cbz;application/x-ext-cb7;application/x-ext-cbr;application/x-ext-cbt;application/x-ext-cbz;application/x-ext-djv;application/x-ext-djvu;image/vnd.djvu;application/x-bzdvi;application/x-dvi;application/x-ext-dvi;application/x-gzdvi;application/pdf;application/x-bzpdf;application/x-ext-pdf;application/x-gzpdf;application/x-xzpdf;application/postscript;application/x-bzpostscript;application/x-gzpostscript;application/x-ext-eps;application/x-ext-ps;image/x-bzeps;image/x-eps;image/x-gzeps;image/tiff;application/oxps;application/vnd.ms-xpsdocument;application/illustrator;
+Actions=new-window;
+
+[Desktop Action new-window]
+Name[de]=Neues Fenster
+Name[en_GB]=New Window
+Name[fr]=Nouvelle fenêtre
+Name[ja]=新しいウィンドウ
+Name[ko]=새 창
+Name[ru]=Создать окно
+Name[zh_CN]=新建窗口
+Name[zh_TW]=新視窗
+Name=New Window
+Exec=env XDG_DATA_HOME=/home/enryu/main/.evince evince --new-window

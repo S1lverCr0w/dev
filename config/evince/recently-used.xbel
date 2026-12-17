@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///mnt/WorkBackUpExt/ELearn_BackUp/code/math/Discrete%20Mathematics%20with%20Applications%205ed.pdf" added="2026-12-17T00:41:49.743126Z" modified="2026-12-17T00:41:49.743129Z" visited="2026-12-17T00:41:49.743127Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Document Viewer" exec="&apos;org.gnome.Evince %u&apos;" modified="2026-12-17T00:41:49.743128Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///mnt/WorkBackUpExt/ELearn_BackUp/code/c/C%20Programming%20-%20A%20Modern%20Approach%20-%202nd_Ed(C89,%20c99)%20-%20King%20.pdf" added="2026-12-17T00:42:16.952777Z" modified="2026-12-17T00:42:16.952779Z" visited="2026-12-17T00:42:16.952777Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Document Viewer" exec="&apos;org.gnome.Evince %u&apos;" modified="2026-12-17T00:42:16.952778Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///mnt/WorkBackUpExt/ELearn_BackUp/code/algorithms/A%20Common-Sense%20Guide%20to%20Data%20Structures%20and%20Algorithms%202ed%20Jay%20Wengrow.pdf" added="2026-12-17T00:46:35.329346Z" modified="2026-12-17T00:46:35.329348Z" visited="2026-12-17T00:46:35.329347Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Document Viewer" exec="&apos;org.gnome.Evince %u&apos;" modified="2026-12-17T00:46:35.329347Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
