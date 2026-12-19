@@ -14,8 +14,8 @@ HISTFILESIZE=-1								# unlimited on disk
 HISTCONTROL=ignoredups
 HISTTIMEFORMAT='%F %T  '					# timestamps in `history`
 shopt -s histappend							# append, never overwrite
-PROMPT_COMMAND='history -a'					# save after every command
-# PROMPT_COMMAND='history -a; history -n'	# alt: terminals share history live
+# PROMPT_COMMAND='history -a'					# save after every command
+PROMPT_COMMAND='history -a; history -n'	# alt: terminals share history live
 
 [[ $- != *i* ]] && return
 
