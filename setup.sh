@@ -217,9 +217,9 @@ config() {
 	log cp "config/bashrc" "$HOME/.bashrc"
 	[ -f $HOME/.bash_profile ] &&  log mv $HOME/.bash_profile $HOME/.bash_profile_$datetime
 	log cp "config/bash_profile" "$HOME/.bash_profile"
-	[ -f "$HOME/main/.evince" ] &&  log mv "$HOME/main/.evince" "$HOME/.evince_$datetime" # create backup
-	log cp "config/evince" "$HOME/main/.evince"
-	log cp "config/org.gnome.Evince.desktop" "$HOME/.local/share/applications/org.gnome.Evince.desktop"
+	[ -d "$HOME/main/.evince" ] &&  log mv "$HOME/main/.evince" "$HOME/.evince_$datetime" # create backup
+	log cp -r "config/evince" "$HOME/main/.evince"
+	log cp "config/org.gnome.Evince.desktop" "$HOME/.local/share/applications/"
 	printf "$info source .bashrc or reopen the terminal\n"
 }
 
