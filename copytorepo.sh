@@ -92,9 +92,9 @@ eww() {
 
 # configs #
 config() {
-	log cp -r "$HOME/.bashrc config/bashrc"
-	log cp -r "$HOME/.bash_profile config/bash_profile"
-	log cp "$HOME/.local/share/applications/org.gnome.Evince.desktop" "config/org.gnome.Evince.desktop"
+	log cp -r "$HOME/.bashrc" "config/bashrc"
+	log cp -r "$HOME/.bash_profile" "config/bash_profile"
+	log cp    "$HOME/.local/share/applications/org.gnome.Evince.desktop" "config/org.gnome.Evince.desktop"
 	log rm -rf "config/evince"
 	log cp -r "$HOME/main/.evince/" "config/evince/"
 	log cp -r "$HOME/.zshrc config/zshrc"
